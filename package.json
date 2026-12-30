@@ -15,7 +15,7 @@
   "homepage": "https://github.com/razorpay/citadel#readme",
   "dependencies": {
     "chokidar": "3.5.2",
-    "express": "4.17.1",
+    "express": "4.22.3",
     "front-matter": "4.0.2",
     "glob": "7.1.7",
     "highlight.js": "10.6.0",
@@ -32,6 +32,27 @@
     "stylus": "0.54.8",
     "webpack": "5.38.1",
     "yargs-parser": "20.2.7"
+  },
+  "overrides": {
+    "express": {
+      "path-to-regexp": "0.1.13",
+      "body-parser": {
+        ".": "1.20.9",
+        "qs": "6.16.3"
+      }
+    },
+    "resolve": {
+      "path-parse": "1.0.7"
+    },
+    "stylus": {
+      "semver": "6.3.2"
+    },
+    "chokidar": {
+      "braces": "3.0.3"
+    },
+    "terser-webpack-plugin": {
+      "terser": "5.51.3"
+    }
   },
   "scripts": {
     "start": "node index serve",
