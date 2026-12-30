@@ -33,6 +33,28 @@
     "webpack": "5.38.1",
     "yargs-parser": "20.2.7"
   },
+  "overrides": {
+    "express": {
+      "path-to-regexp": "0.1.13",
+      "body-parser": {
+        ".": "1.20.9",
+        "qs": "6.16.3"
+      },
+      "qs": "6.7.3"
+    },
+    "resolve": {
+      "path-parse": "1.0.7"
+    },
+    "stylus": {
+      "semver": "6.3.2"
+    },
+    "chokidar": {
+      "braces": "3.0.3"
+    },
+    "terser-webpack-plugin": {
+      "terser": "5.51.3"
+    }
+  },
   "scripts": {
     "start": "node index serve",
     "build": "node index"
